@@ -1,0 +1,6 @@
+{
+  "name": "همراه‌تیم | مدیریت کار و اشتراک رسانه تیمی",
+  "description": "مدیریت تسک، گفتگوی متنی، پیام صوتی و اشتراک تصویر برای تیم‌های ۴ نفره با همگام‌سازی لحظه‌ای",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
